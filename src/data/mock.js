@@ -152,8 +152,8 @@ export const products = [
     category: "men",
     subcategory: "Pants",
     images: [
-      "https://images.unsplash.com/photo-1506629905607-d405b23cdc0b?w=600&h=800&fit=crop&crop=center",
-      "https://images.unsplash.com/photo-1506629905607-d405b23cdc0b?w=600&h=800&fit=crop&crop=top"
+      "https://ca.34heritage.com/cdn/shop/files/2T56ZzOPWqXN748DnjVogmLGqnBhAxUgwImlO1V3.jpg?v=1724704778",
+      "https://www.thecloakroom.com.au/cdn/shop/files/Tailored-Chinos-Custom-Made.png?v=1719194989&width=1080"
     ],
     colors: ["Navy", "Khaki", "Olive"],
     sizes: ["30", "32", "34", "36", "38"],
